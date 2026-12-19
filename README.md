@@ -2,5 +2,4 @@
 
 **Live:** https://manjilasingh.github.io
 
-
-Built with [Claude](https://claude.ai).
+Built with assistance from [Claude](https://claude.ai).
