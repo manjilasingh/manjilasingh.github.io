@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="cloud">
+      <circle cx="17.5" cy="39" r="8.5"/>
+      <circle cx="26" cy="30" r="10"/>
+      <circle cx="39" cy="28" r="12"/>
+      <circle cx="47" cy="38" r="8"/>
+      <rect x="9" y="36" width="46" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0a0a0a"/>
+  <g fill="#fffaf1">
+    <circle cx="17.5" cy="39" r="8.5"/>
+    <circle cx="26" cy="30" r="10"/>
+    <circle cx="39" cy="28" r="12"/>
+    <circle cx="47" cy="38" r="8"/>
+    <rect x="9" y="36" width="46" height="12" rx="6"/>
+  </g>
+  <ellipse cx="32" cy="53" rx="30" ry="9" fill="#ecdcc6" clip-path="url(#cloud)"/>
+  <circle cx="26.5" cy="35" r="2.1" fill="#0a0a0a"/>
+  <circle cx="37.5" cy="35" r="2.1" fill="#0a0a0a"/>
+  <path d="M29.3 38.6 q2.7 2.6 5.4 0" fill="none" stroke="#0a0a0a" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="22" cy="39.3" rx="3" ry="1.8" fill="#e8364f" opacity=".55"/>
+  <ellipse cx="42" cy="39.3" rx="3" ry="1.8" fill="#e8364f" opacity=".55"/>
+</svg>

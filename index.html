@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manjila Singh · DevOps Engineer</title>
+  <meta name="description" content="Manjila Singh: DevOps engineer at the Alabama Water Institute, helping hydrologists and researchers deploy their apps to the cloud with CI/CD pipelines and cost guardrails.">
+  <meta property="og:title" content="Manjila Singh · DevOps Engineer">
+  <meta property="og:description" content="Getting hydrology research apps onto the cloud, with CI/CD pipelines and cost guardrails.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f4e9dc">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || "light";
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Caveat:wght@600&family=Noto+Sans+Devanagari:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=34">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home" aria-label="Manjila Singh, back to top">
+        <img src="assets/favicon.svg" width="32" height="32" alt="">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="kbd-btn" type="button" data-open-palette aria-label="Open command menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <kbd class="mod-key">⌘K</kbd>
+        </button>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="resume-btn" href="assets/Manjila_Singh_Resume.pdf" target="_blank" rel="noopener">Résumé
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-head">
+            <h1 class="hero-name"><span class="name-swap intro" tabindex="0" title="मन्जिला"><span class="sr-only">Manjila</span><span class="sizer en" aria-hidden="true">Manjila</span><span class="sizer ne" lang="ne" aria-hidden="true">मन्जिला</span><span class="typed" aria-hidden="true"><span class="typed-text">Manjila</span><span class="caret"></span></span></span><br>Singh<span class="accent">.</span></h1>
+            <!-- PHOTO: assets/images/hero.jpg (portrait, roughly 4:5) -->
+            <figure class="polaroid hero-polaroid">
+              <span class="tape" aria-hidden="true"></span>
+              <div class="photo" data-ph="hero.jpg">
+                <img src="assets/images/hero.jpg" alt="Manjila Singh" onerror="this.parentElement.classList.add('empty');this.remove()">
+              </div>
+              <figcaption>hi, that's me 👋</figcaption>
+            </figure>
+          </div>
+          <p class="hero-role">
+            I build <span class="rotator" aria-live="polite"><span class="rotator-text">CI/CD pipelines</span></span>
+          </p>
+          <p class="hero-lead">
+            DevOps engineer at the Alabama Water Institute. I help hydrologists and researchers get their apps and datasets deployed to the cloud with robust CI/CD pipelines and cost guardrails.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="assets/Manjila_Singh_Resume.pdf" target="_blank" rel="noopener">View résumé
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+          <ul class="socials">
+            <li data-github-only><a data-github-link href="#" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/manjilasingh" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a></li>
+            <li data-email-only><a data-email-link href="#" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Interactive terminal -->
+          <div class="terminal spotlight" data-terminal>
+            <div class="term-bar">
+              <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="term-hint">try <code>help</code></span>
+            </div>
+            <div class="term-body" data-term-body>
+              <div class="term-out" data-term-out aria-live="polite"></div>
+              <form class="term-line" data-term-form autocomplete="off">
+                <label class="prompt" for="term-input"><span class="u">manjila</span>@us-east-1<span class="c">:~$</span></label>
+                <input id="term-input" data-term-input type="text" spellcheck="false" aria-label="Terminal command">
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container" id="github-activity" data-github-only hidden>
+        <div class="heatmap-card spotlight">
+          <div class="heatmap-head">
+            <span class="mono-label">Proof I actually code</span>
+            <span class="gh-total"></span>
+          </div>
+          <div class="heatmap-scroll"><div class="heatmap" role="img" aria-label="GitHub contributions over the last year"></div></div>
+          <div class="heatmap-foot">
+            <a data-github-link href="#" target="_blank" rel="noopener" class="gh-user"></a>
+            <span class="legend"><span>less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>more</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>Experience</h2>
+          </div>
+        </header>
+
+        <ol class="gitlog">
+          <li class="commit reveal">
+            <span class="node head" aria-hidden="true"></span>
+            <div class="commit-meta">
+              <span class="hash">e51d0b7</span>
+              <span class="ref">HEAD → main</span>
+              <span class="when">Jun 2026 – Present</span>
+            </div>
+            <div class="commit-card spotlight">
+              <div class="commit-main">
+                <h3>Development Operations Engineer I</h3>
+                <p class="sub">Alabama Water Institute · Tuscaloosa, AL</p>
+                <p class="story"><strong>I connect researchers with the cloud tools they need.</strong> I set up their AWS and multi-cloud access, help them figure out the best way to deploy, and keep apps like the NWPS flood map emulator running. I also keep our AWS secure and cost-efficient. I keep costs down by cleaning up idle EBS volumes and unused S3 storage and right-sizing over-provisioned instances.</p>
+                <ul class="tags"><li>AWS</li><li>IAM</li><li>EC2</li><li>EBS</li><li>S3</li><li>Multi-cloud</li><li>Cost optimization</li></ul>
+              </div>
+              <!-- PHOTO: assets/images/awi.jpg (Alabama Water Institute, work or team photo) -->
+              <figure class="attachment">
+                <div class="polaroid small">
+                  <div class="photo" data-ph="awi.jpg">
+                    <img src="assets/images/awi.jpg" alt="At work at the Alabama Water Institute" onerror="this.parentElement.classList.add('empty');this.remove()">
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </li>
+
+          <li class="commit reveal">
+            <span class="node" aria-hidden="true"></span>
+            <div class="commit-meta">
+              <span class="hash">a3f9c21</span>
+              <span class="when">May 2024 – May 2026</span>
+            </div>
+            <div class="commit-card spotlight">
+              <div class="commit-main">
+                <h3>Graduate Research Assistant</h3>
+                <p class="sub">The University of Alabama · Tuscaloosa, AL</p>
+                <p class="story"><strong>This is where I learned to take research tools from development to production.</strong> I deployed a geospatial visualizer on EC2 behind Nginx and HTTPS, benchmarked application across HPC, AWS, Google Cloud and Docker, and wrote the GitHub Actions workflows for automatic build and deployment. Along the way I actively maintained CIROH's documentation portal and built Power Automate flows that turn form requests into Azure tickets automatically.</p>
+                <ul class="tags"><li>AWS EC2</li><li>Nginx</li><li>Docker</li><li>SLURM</li><li>Google Cloud</li><li>GitHub Actions</li><li>Power Automate</li><li>Markdown</li></ul>
+              </div>
+              <!-- PHOTO: assets/images/research.jpg (lab, conference or team photo) -->
+              <figure class="attachment">
+                <div class="polaroid small">
+                  <div class="photo" data-ph="research.jpg">
+                    <img src="assets/images/research.jpg" alt="At work as a graduate research assistant" onerror="this.parentElement.classList.add('empty');this.remove()">
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </li>
+
+          <li class="commit reveal">
+            <span class="node" aria-hidden="true"></span>
+            <div class="commit-meta">
+              <span class="hash">7be04d8</span>
+              <span class="when">Aug 2023 – May 2024</span>
+            </div>
+            <div class="commit-card spotlight">
+              <div class="commit-main">
+                <h3>Web Developer Student Assistant</h3>
+                <p class="sub">The University of Alabama · Tuscaloosa, AL</p>
+                <p class="story"><strong>My first web job: building pages for a department website in WordPress.</strong> I took the content I was given and turned it into pages, updating plugins and themes. I used Bootstrap to keep layouts responsive and beta-tested new features in Bitbucket before they went live.</p>
+                <ul class="tags"><li>WordPress</li><li>Bootstrap</li><li>HTML/CSS</li><li>Bitbucket</li></ul>
+              </div>
+              <!-- PHOTO: assets/images/webdev.jpg (workspace or team photo) -->
+              <figure class="attachment">
+                <div class="polaroid small tilt-left">
+                  <div class="photo" data-ph="webdev.jpg">
+                    <img src="assets/images/webdev.jpg" alt="At work as a web developer student assistant" onerror="this.parentElement.classList.add('empty');this.remove()">
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </li>
+
+          <li class="commit commit-root reveal">
+            <span class="node root" aria-hidden="true"></span>
+            <div class="commit-meta">
+              <span class="hash">0000001</span>
+              <span class="when">initial commit</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>Projects</h2>
+
+          </div>
+        </header>
+
+        <div class="bento">
+          <article class="project full spotlight reveal">
+            <div class="diagram hub nwps" aria-hidden="true">
+              <svg viewBox="0 0 520 170">
+                <g class="asg"><rect x="368" y="8" width="144" height="154" rx="12"/><text x="440" y="25">auto-scaling group</text></g>
+                <g class="hub-wires">
+                  <path d="M124 85H190"/>
+                  <path d="M310 85 C350 85 345 48 380 48"/><path d="M310 85H380"/><path d="M310 85 C350 85 345 122 380 122"/>
+                </g>
+                <g class="hub-dots">
+                  <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M124 85H190"/></circle>
+                  <circle r="4"><animateMotion dur="2.4s" begin=".4s" repeatCount="indefinite" path="M310 85 C350 85 345 48 380 48"/></circle>
+                  <circle r="4"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M310 85H380"/></circle>
+                  <circle r="4"><animateMotion dur="2.4s" begin="2s" repeatCount="indefinite" path="M310 85 C350 85 345 122 380 122"/></circle>
+                </g>
+                <g class="hub-env"><rect x="20" y="66" width="104" height="38" rx="9"/><text x="72" y="89">1,000+ users</text></g>
+                <g class="hub-center"><rect x="190" y="62" width="120" height="46" rx="10"/><text x="250" y="89">load balancer</text></g>
+                <g class="hub-env">
+                  <rect x="380" y="33" width="120" height="30" rx="8"/><text x="440" y="52">EC2 · Next.js</text>
+                  <rect x="380" y="70" width="120" height="30" rx="8"/><text x="440" y="89">EC2 · Next.js</text>
+                  <rect x="380" y="107" width="120" height="30" rx="8"/><text x="440" y="126">EC2 · Next.js</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="kind">Research platform</span><span class="date">Dec 2026</span></div>
+              <h3>NWPS Flood Map Emulator</h3>
+              <p>A configurable replica of NOAA's National Water Prediction Service flood map, built so social scientists can study how map design shapes flood-risk understanding and decisions. Containerized with Docker, deployed by GitHub Actions, and moved to EC2 behind a load balancer with auto-scaling to serve 1,000+ study participants.</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>MapLibre GL</li><li>Docker</li><li>AWS</li><li>GitHub Actions</li></ul>
+              <div class="project-links"><a class="project-link" href="https://github.com/manjilasingh/FIMBox-Sandbox-Admin-" target="_blank" rel="noopener" aria-label="View code for the NWPS Flood Map Emulator on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code<span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project wide spotlight reveal">
+            <div class="diagram unet" aria-hidden="true">
+              <svg viewBox="0 0 520 200">
+                <defs>
+                  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z"/></marker>
+                </defs>
+                <g class="skip"><path d="M92 38H428"/><path d="M142 78H378"/><path d="M192 118H328"/></g>
+                <g class="enc">
+                  <rect x="40" y="20" width="44" height="36" rx="6"/>
+                  <rect x="94" y="60" width="40" height="36" rx="6"/>
+                  <rect x="144" y="100" width="40" height="36" rx="6"/>
+                </g>
+                <rect class="bottleneck" x="232" y="140" width="56" height="40" rx="8"/>
+                <g class="dec">
+                  <rect x="336" y="100" width="40" height="36" rx="6"/>
+                  <rect x="386" y="60" width="40" height="36" rx="6"/>
+                  <rect x="436" y="20" width="44" height="36" rx="6"/>
+                </g>
+                <g class="flow">
+                  <path d="M64 58 112 60M116 98 162 100M166 138 236 158" marker-end="url(#arr)"/>
+                  <path d="M286 158 354 138M358 100 404 96M408 60 456 56" marker-end="url(#arr)"/>
+                </g>
+                <g class="lbl">
+                  <text x="62" y="14">SAR in</text>
+                  <text x="458" y="14">mask out</text>
+                  <text x="260" y="196">bottleneck</text>
+                  <text x="110" y="160">ResNet encoder</text>
+                  <text x="410" y="160">decoder</text>
+                  <text x="260" y="32" class="skip-lbl">skip connections</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="kind">Deep learning research</span><span class="date">Nov 2025</span></div>
+              <h3>Semantic Segmentation of SAR Images</h3>
+              <p>Architected and trained a U-Net for object-level semantic segmentation on Gaofen SAR imagery, then swapped in a ResNet encoder. A patchified training pipeline stretched the small dataset to 81.72% overall accuracy, 5.88% above the published baseline.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li><li>U-Net</li><li>ResNet</li></ul>
+              <div class="project-links"><a class="project-link" href="https://github.com/manjilasingh/FUSAR_Map_Segmentation" target="_blank" rel="noopener" aria-label="View code for SAR image segmentation on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code<span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project spotlight reveal">
+            <div class="diagram pipe" aria-hidden="true">
+              <div class="pipe-row">
+                <span class="pipe-node">push</span><span class="pipe-wire"></span>
+                <span class="pipe-node">build</span><span class="pipe-wire"></span>
+                <span class="pipe-split">
+                  <span class="pipe-node env">staging</span>
+                  <span class="pipe-node env prod">production</span>
+                </span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="kind">Research showcase site</span><span class="date">Apr 2025</span></div>
+              <h3>NGIAB Portfolio Website</h3>
+              <p>The portfolio website for NextGen In A Box, showcasing its tools and research. It shows live download counts, and GitHub Actions deploys every change to staging, then production.</p>
+              <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>GitHub Actions</li></ul>
+              <div class="project-links"><a class="project-link" href="https://github.com/CIROH-UA/ngiab-website" target="_blank" rel="noopener" aria-label="View code for the NGIAB website on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code<span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project spotlight reveal">
+            <div class="diagram stack" aria-hidden="true">
+              <div class="compose">
+                <span class="compose-label">docker compose</span>
+                <span class="svc">Express.js</span>
+                <span class="svc">Django</span>
+                <span class="svc db">PostgreSQL</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="kind">Full-stack web app</span><span class="date">Jan 2025</span></div>
+              <h3>Mentor Management System</h3>
+              <p>Streamlines mentor assignment for UA's Computer Science department, using containerized Express.js and Django services backed by PostgreSQL.</p>
+              <ul class="tags"><li>Express.js</li><li>Django</li><li>Docker</li><li>PostgreSQL</li></ul>
+              <div class="project-links"><a class="project-link" href="https://github.com/manjilasingh/mentor-management-system" target="_blank" rel="noopener" aria-label="View code for the Mentor Management System on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code<span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project wide spotlight reveal">
+            <div class="diagram bench-term" aria-hidden="true">
+              <svg viewBox="0 0 520 170">
+                <rect class="bt-bg" x="50" y="8" width="420" height="156" rx="10"/>
+                <rect class="bt-bar" x="51" y="9" width="418" height="20" rx="9"/>
+                <circle cx="66" cy="19" r="4" fill="#ff5f57"/><circle cx="80" cy="19" r="4" fill="#febc2e"/><circle cx="94" cy="19" r="4" fill="#28c840"/>
+                <g class="bt-lines">
+                  <text x="68" y="50" xml:space="preserve" style="--delay: 0.00s"><tspan class="p">manjila@us-east-1:~$</tspan> ngiab benchmark</text>
+                  <text x="68" y="71" xml:space="preserve" style="--delay: 0.55s">hpc     <tspan class="dots">.........</tspan>  <tspan class="g">✓ done</tspan></text>
+                  <text x="68" y="92" xml:space="preserve" style="--delay: 1.10s">aws     <tspan class="dots">.........</tspan>  <tspan class="g">✓ done</tspan></text>
+                  <text x="68" y="113" xml:space="preserve" style="--delay: 1.65s">gcp     <tspan class="dots">.........</tspan>  <tspan class="g">✓ done</tspan></text>
+                  <text x="68" y="134" xml:space="preserve" style="--delay: 2.20s">docker  <tspan class="dots">.........</tspan>  <tspan class="g">✓ done</tspan></text>
+                  <text x="68" y="155" xml:space="preserve" style="--delay: 2.75s"><tspan class="g">all 4 runs finished and match ✓</tspan></text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="kind">Research engineering</span><span class="date">2024</span></div>
+              <h3>Cross-Platform NGIAB Benchmarking</h3>
+              <p>NextGen In A Box (NGIAB) is a framework that runs multiple hydrologic models together to predict streamflow. I ran it on HPC clusters, AWS, Google Cloud and local Docker, timed each run, and checked that it worked correctly on every platform.</p>
+              <ul class="tags"><li>NGIAB</li><li>Docker</li><li>SLURM</li><li>AWS</li><li>Google Cloud</li></ul>
+              <div class="project-links"><a class="project-link" href="https://www.sciencedirect.com/science/article/pii/S1364815225003500" target="_blank" rel="noopener" aria-label="Read the NGIAB paper in Environmental Modelling and Software"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Read the paper<span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>What I work with</h2>
+            <p>The tools I reach for to ship research software, cloud infrastructure and web apps.</p>
+          </div>
+        </header>
+      </div>
+      <div class="marquees" data-marquees></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>Education</h2>
+            <p>Roll Tide!</p>
+          </div>
+        </header>
+
+        <div class="degrees">
+          <article class="degree spotlight reveal">
+            <!-- PHOTO: assets/images/grad-bs.jpg (bachelor's graduation, landscape 4:3) -->
+            <div class="degree-photo">
+              <div class="photo" data-ph="grad-bs.jpg">
+                <img src="assets/images/grad-bs.jpg" alt="Bachelor's graduation" onerror="this.parentElement.classList.add('empty');this.remove()">
+              </div>
+              <span class="degree-year">2025</span>
+            </div>
+            <div class="degree-body">
+              <span class="degree-level">B.S.</span>
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p class="sub">The University of Alabama · Graduated May 2025</p>
+              <div class="gpa">
+                <div class="gpa-top"><span>GPA</span><b>4.00<small> / 4.00</small></b></div>
+                <div class="gpa-bar"><i style="--w: 100%"></i></div>
+              </div>
+            </div>
+          </article>
+
+          <div class="degree-link" aria-hidden="true">
+            <span class="link-line"></span>
+            <span class="link-label">level up</span>
+            <span class="link-line"></span>
+          </div>
+
+          <article class="degree latest spotlight reveal">
+            <!-- PHOTO: assets/images/grad-ms.jpg (master's graduation, landscape 4:3) -->
+            <div class="degree-photo">
+              <div class="photo" data-ph="grad-ms.jpg">
+                <img src="assets/images/grad-ms.jpg" alt="Master's graduation" onerror="this.parentElement.classList.add('empty');this.remove()">
+              </div>
+              <span class="degree-year">2026</span>
+            </div>
+            <div class="degree-body">
+              <span class="degree-level">M.S.</span>
+              <h3>Master of Science in Computer Science</h3>
+              <p class="sub">The University of Alabama · Graduated May 2026</p>
+              <div class="gpa">
+                <div class="gpa-top"><span>GPA</span><b>3.90<small> / 4.00</small></b></div>
+                <div class="gpa-bar"><i style="--w: 97.5%"></i></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="subsection">
+          <header class="section-head reveal">
+            <div>
+              <h3>Coursework</h3>
+              <p>Relevant courses I have taken.</p>
+            </div>
+          </header>
+          <ul class="course-chips reveal">
+            <li>High-Performance Computing</li><li>Full-Stack Development</li><li>Computer Networks</li>
+            <li>Data Science</li><li>Computational Foundations of ML</li><li>Reinforcement Learning</li>
+            <li>Software Interface Design</li><li>Software Design &amp; Engineering</li>
+          </ul>
+        </div>
+
+        <div class="subsection">
+          <header class="section-head reveal">
+            <div>
+              <h3>Certifications</h3>
+              <p>Cloud credentials I have earned.</p>
+            </div>
+          </header>
+          <div class="cert-grid">
+            <article class="cert spotlight reveal">
+              <img class="mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="" loading="lazy">
+              <div><b>AWS Certified Cloud Practitioner</b><span>Amazon Web Services · Oct 2026 – Oct 2029</span><a class="project-link cert-link" href="https://www.credly.com/badges/8011fee3-0563-4ac2-bc4c-60d8258058c3" target="_blank" rel="noopener" aria-label="Verify the AWS Certified Cloud Practitioner badge on Credly">Verify on Credly<span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="cert spotlight reveal">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="" loading="lazy">
+              <div><b>Google Cloud Fundamentals: Core Infrastructure</b><span>Google Cloud · Coursera</span><a class="project-link cert-link" href="https://www.coursera.org/account/accomplishments/verify/F98JZLWHPKKN" target="_blank" rel="noopener" aria-label="Verify the Google Cloud Fundamentals certificate on Coursera">Verify on Coursera<span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <header class="section-head reveal">
+            <div>
+              <h3>Publications &amp; talks</h3>
+              <p>Research I have contributed to.</p>
+            </div>
+          </header>
+          <div class="pub-list">
+            <article class="pub spotlight reveal">
+              <span class="pub-type">Poster · 2026</span>
+              <h4>CIROH-2i2c JupyterHub: A Managed, Cloud-Based Computing Platform for Reproducible Hydrologic Research and Training</h4>
+              <p>American Geophysical Union (AGU) Annual Meeting</p>
+            </article>
+            <article class="pub spotlight reveal">
+              <span class="pub-type">Journal paper · 2025</span>
+              <h4>NextGen In A Box (NGIAB): Open-source containerization of the NextGen framework to enable community-driven hydrology modeling</h4>
+              <p>Co-author · Environmental Modelling &amp; Software, Vol. 193</p>
+              <div class="project-links"><a class="project-link" href="https://doi.org/10.1016/j.envsoft.2025.106666" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Read the paper<span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="pub spotlight reveal">
+              <span class="pub-type">Poster · 2025</span>
+              <h4>CIROH's Hub Poised to Power Research Community Engagement</h4>
+              <p>American Geophysical Union (AGU) Annual Meeting</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container contact-hero">
+        <div class="contact-copy reveal">
+          <h2 class="contact-title">contact<span class="accent">.</span></h2>
+          <p class="contact-lead">Get in touch with me through any of these.</p>
+          <ul class="contact-socials">
+            <li>
+              <a href="https://www.linkedin.com/in/manjilasingh" target="_blank" rel="noopener">
+                <span class="cs-icon li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></span>
+                LinkedIn
+              </a>
+            </li>
+            <li data-github-only>
+              <a data-github-link href="#" target="_blank" rel="noopener">
+                <span class="cs-icon gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+                GitHub
+              </a>
+            </li>
+            <li data-email-only>
+              <a data-email-link href="#">
+                <span class="cs-icon em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="assets/Manjila_Singh_Resume.pdf" target="_blank" rel="noopener">
+                <span class="cs-icon cv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+                Résumé
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- PHOTO: assets/images/contact.jpg (cropped inside the doorway, 3:4) -->
+        <figure class="contact-portrait">
+          <div class="cutout">
+            <div class="photo" data-ph="contact.jpg">
+              <img src="assets/images/contact.jpg" alt="Manjila Singh smiling in a doorway" onerror="this.parentElement.classList.add('empty');this.remove()">
+            </div>
+            <span class="cutout-paper" aria-hidden="true"><span class="cutout-sheet"></span></span>
+          </div>
+        </figure>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Manjila Singh</span>
+      <span class="mono-label">Press <kbd class="mod-key">⌘K</kbd> to jump anywhere</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Command palette -->
+  <div class="palette" data-palette hidden>
+    <div class="palette-backdrop" data-close-palette></div>
+    <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command menu">
+      <div class="palette-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" placeholder="Jump to a section or run an action…" aria-label="Search commands" data-palette-input
+               role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox" data-palette-list></ul>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="script.js?v=14"></script>
+</body>
+</html>
